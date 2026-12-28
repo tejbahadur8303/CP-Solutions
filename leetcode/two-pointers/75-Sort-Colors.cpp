@@ -11,7 +11,10 @@ public:
              
         
        }
-   swap(nums[i],nums[mini]);
+//    swap(nums[i],nums[mini]);
+   int temp=nums[i];
+   nums[i]=nums[mini];
+   nums[mini]=temp;
        
     }
     }
